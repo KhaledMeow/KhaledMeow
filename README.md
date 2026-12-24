@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Khaled Waleed" width="100%" />
+  <img src="./khaled-svg.svg" alt="Khaled Waleed" width="100%" />
 </p>
 
 <p align="center">
