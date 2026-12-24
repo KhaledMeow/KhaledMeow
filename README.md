@@ -1,52 +1,55 @@
-# Hi, I'm Khaled Waleed 👋
+<div align="center">
+  <h1>Khaled Waleed</h1>
+  <p><strong>Front-End Developer · WordPress &amp; Bricks Builder · Technical SEO</strong></p>
+  <p>
+    CS graduate (AOU, 2025) based in Giza, Egypt.<br/>
+    Building fast, responsive, bilingual (Arabic RTL / English LTR) web platforms and custom WordPress systems.
+  </p>
 
-**Front-End Developer · WordPress & Bricks Builder Engineer · Technical SEO Specialist**
-
-I build fast, responsive, bilingual (Arabic RTL / English LTR) web platforms, custom WordPress architectures, and clean front-end interfaces. Based in Giza, Egypt.
-
----
-
-### 🔭 Current Focus & What I'm Working On
-- **B2B Marketplace Engineering:** Recently architected and delivered [Wasla Net](https://wasla-net.com), a multi-role B2B wholesale marketplace built with WordPress, Bricks Builder, and custom ACF/CPT workflows.
-- **UI & Performance Optimization:** Maintaining and optimizing [Mohaseb Mas](https://mohaseb-mas.com) (Elementor, Rank Math, caching, and custom RTL CSS/JS components).
-- **Front-End Craft:** Deepening my focus on modern JavaScript, React.js, accessible RTL/LTR layout systems, and clean CSS architecture.
-- **Open to:** Front-End / Web Developer roles and collaborative projects where UI polish and performance matter.
-
----
-
-### 🛠️ Tech Stack
-
-**Front-End & UI**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![RTL/LTR](https://img.shields.io/badge/Bilingual_UI-RTL%20%2F%20LTR-4B5563?style=flat-square)
-
-**CMS & Platform Engineering**  
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Bricks Builder](https://img.shields.io/badge/Bricks_Builder-FFD500?style=flat-square&logoColor=black)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
-![ACF](https://img.shields.io/badge/ACF_&_CPT_UI-00E4BC?style=flat-square&logoColor=black)
-
-**SEO, Analytics & Infrastructure**  
-![Rank Math](https://img.shields.io/badge/Rank_Math_SEO-4B3C9A?style=flat-square&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-![Google Tag Manager](https://img.shields.io/badge/GTM-246FDB?style=flat-square&logo=googletagmanager&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+  <p>
+    <a href="https://www.linkedin.com/in/khaled-waleed-k10802/"><img src="https://img.shields.io/badge/LinkedIn-0D306B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:khaled.waleed.10802@gmail.com"><img src="https://img.shields.io/badge/Email-8B0C12?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/KhaledMeow"><img src="https://img.shields.io/badge/GitHub-F05A28?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  </p>
+</div>
 
 ---
 
-### 🌐 Selected Live Work
-| Project | Role | Highlights |
+## Tech Stack
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Front-End &amp; UI</strong><br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-F05A28?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0D306B?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F05A28?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/React.js-0D306B?style=flat-square&logo=react&logoColor=white" alt="React.js" /> <img src="https://img.shields.io/badge/RTL_%2F_LTR-8B0C12?style=flat-square" alt="RTL LTR UI" />
+    </td>
+    <td width="33%" valign="top">
+      <strong>CMS &amp; Platforms</strong><br/><br/>
+      <img src="https://img.shields.io/badge/WordPress-0D306B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" /> <img src="https://img.shields.io/badge/Bricks-F05A28?style=flat-square&logo=wordpress&logoColor=white" alt="Bricks Builder" /> <img src="https://img.shields.io/badge/Elementor-8B0C12?style=flat-square&logo=elementor&logoColor=white" alt="Elementor" /> <img src="https://img.shields.io/badge/ACF_%26_CPT-0D306B?style=flat-square&logo=wordpress&logoColor=white" alt="ACF and CPT UI" /> <img src="https://img.shields.io/badge/Forminator-F05A28?style=flat-square" alt="Forminator" />
+    </td>
+    <td width="34%" valign="top">
+      <strong>SEO, Analytics &amp; Cloud</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Rank_Math-8B0C12?style=flat-square&logo=google&logoColor=white" alt="Rank Math SEO" /> <img src="https://img.shields.io/badge/GA4-F05A28?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics" /> <img src="https://img.shields.io/badge/GTM-0D306B?style=flat-square&logo=googletagmanager&logoColor=white" alt="Google Tag Manager" /> <img src="https://img.shields.io/badge/Cloudflare-F05A28?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" /> <img src="https://img.shields.io/badge/Git-0D306B?style=flat-square&logo=git&logoColor=white" alt="Git" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Production Work
+
+| Platform | Role | Key Implementation |
 | :--- | :--- | :--- |
-| **[Wasla Net](https://wasla-net.com)** | Lead Builder & Admin | B2B apparel & wholesale marketplace with 4 user-role dashboards, custom inquiry flows, and Bricks Builder architecture. |
-| **[Mohaseb Mas](https://mohaseb-mas.com)** | Web Admin & SEO | Accounting & financial platform; built custom RTL search/filter directories, sticky TOC layouts, and SEO optimizations. |
-| **[Watan Al Rfoof](https://watanalrfoof.com)** | E-commerce & SEO | Bilingual Arabic/English Salla store structure, Search Console setup, and SEO metadata templates. |
+| ![Wasla Net](https://img.shields.io/badge/Wasla_Net-F05A28?style=flat-square) | **B2B Marketplace** | Built and delivered [wasla-net.com](https://wasla-net.com) on WordPress &amp; Bricks Builder with 4 user-role dashboards, ACF/CPT UI schemas, inquiry flows, and Cloudways + Cloudflare. |
+| ![Mohaseb Mas](https://img.shields.io/badge/Mohaseb_Mas-0D306B?style=flat-square) | **Admin &amp; SEO** | Maintaining [mohaseb-mas.com](https://mohaseb-mas.com) with Elementor, custom RTL CSS/JS components, Rank Math SEO, WP Rocket, LiteSpeed Cache, and UpdraftPlus. |
+| ![Watan Al Rfoof](https://img.shields.io/badge/Watan_Al_Rfoof-8B0C12?style=flat-square) | **Commerce &amp; SEO** | Bilingual Arabic/English Salla catalog setup on [watanalrfoof.com](https://watanalrfoof.com), SEO metadata templates, and Google Search Console configuration. |
 
 ---
 
-### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/khaled-waleed-k10802](https://www.linkedin.com/in/khaled-waleed-k10802/)
-- **Email:** [khaled.waleed.10802@gmail.com](mailto:khaled.waleed.10802@gmail.com)
+<details>
+<summary><strong>Engineering notes from recent builds</strong></summary>
+<br/>
+
+- **Multi-role architecture:** Structured scoped dashboards and custom post types on [wasla-net.com](https://wasla-net.com) so buyers, sellers, and ops teams work inside clean, isolated workflows.
+- **RTL/LTR parity:** Built reusable CSS logical-property patterns for search inputs, sticky table-of-contents sidebars, and horizontal drag-scroll tracks without icon overlaps or clipping.
+- **Cache-aware SEO:** Aligned Rank Math and Search Console indexing rules with LiteSpeed Cache, WP Rocket, and Cloudflare so updates stay fast and crawlable.
+
+</details>
