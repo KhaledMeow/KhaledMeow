@@ -1,7 +1,11 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/khaled-waleed-k10802/"><img src="https://img.shields.io/badge/LinkedIn-0D306B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:khaled.waleed.10802@gmail.com"><img src="https://img.shields.io/badge/Email-8B0C12?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/KhaledMeow"><img src="https://img.shields.io/badge/GitHub-F05A28?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="./assets/banner.svg" alt="Khaled Waleed" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/khaled-waleed-k10802/"><img src="https://img.shields.io/badge/LinkedIn-0D306B?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:khaled.waleed.10802@gmail.com"><img src="https://img.shields.io/badge/Email-8B0C12?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/KhaledMeow"><img src="https://img.shields.io/badge/GitHub-F05A28?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
 
 ## Tech Stack
